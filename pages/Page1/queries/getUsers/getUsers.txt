@@ -1,0 +1,4 @@
+SELECT * FROM public."users" 
+where name ILIKE {{Input1.text}} and country ILIKE {{Select1.selectedOptionValue}}
+OFFSET {{Table1.pageOffset}}
+limit {{Table1.pageSize}};
